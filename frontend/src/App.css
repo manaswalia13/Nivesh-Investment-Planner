@@ -1,0 +1,40 @@
+body { font-family: 'Segoe UI', sans-serif; background-color: #f0f2f5; margin: 0; }
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+.header {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white; padding: 20px; border-radius: 10px;
+  text-align: center; margin-bottom: 30px;
+}
+
+.main-content { display: flex; gap: 30px; flex-wrap: wrap; }
+.form-card { flex: 1; min-width: 300px; background: white; padding: 25px; border-radius: 15px; height: fit-content; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.results-wrapper { flex: 2; min-width: 400px; display: flex; flex-direction: column; gap: 15px; }
+.results-card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+
+/* Inputs */
+.input-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; font-weight: 600; color: #444; }
+input, select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; }
+button { width: 100%; padding: 12px; background: #27ae60; color: white; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; font-weight: bold; }
+button:hover { background: #219150; }
+
+/* Result Elements */
+.result-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.badge { background: #e3f2fd; color: #1565c0; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; border: 1px solid #bbdefb; }
+
+.stats-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+.stat-box { background: #f8f9fa; padding: 15px; border-radius: 8px; border-left: 4px solid #27ae60; }
+.stat-box h3 { margin: 0; font-size: 14px; color: #666; }
+.stat-box p { margin: 5px 0 0 0; font-size: 22px; font-weight: bold; color: #333; }
+
+/* Recommendations */
+.recommendation-box { background: #fff8e1; border: 1px solid #ffecb3; padding: 15px; border-radius: 8px; margin-bottom: 20px; }
+.recommendation-box h3 { margin-top: 0; font-size: 16px; color: #f57f17; }
+.recommendation-box ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.recommendation-box li { background: white; padding: 6px 12px; border-radius: 4px; font-size: 14px; font-weight: 500; box-shadow: 0 1px 2px rgba(0,0,0,0.1); }
+
+.charts-row { display: flex; gap: 20px; }
+.chart-box { flex: 1; text-align: center; }
+.btn-download { background: #34495e; margin-top: 10px; }
+.btn-download:hover { background: #2c3e50; }
